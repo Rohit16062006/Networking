@@ -3,6 +3,10 @@ This repository Consists of my Daily Practise in Cisco Packet Tracer.
 
 
 
+Day-1 lab is the introduction of sample network. it demonstartes how the data travells from one zone to another zone using differnt networking devices like switch router and firewall every device have their specific works and some protocols to ensure safe and secure transfer of the data
+
+
+
 
 
 Day-4 lab consists of updated configuration settings on the Router and Switch.
