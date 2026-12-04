@@ -11,7 +11,7 @@ Day-2 in this lab the connectins are made to different devices using different t
 
 
 
-Day-3 in this lab the simulation mode of the cisco packet tracer have been used to understand the data packets travelling using different protocols in simulation mode.
+Day-3 in this lab the simulation mode of the cisco packet tracer have been used to understand the data packets travelling using different protocols in simulation mode in cisco packet tracker.
 
 
 
