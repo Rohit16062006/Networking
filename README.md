@@ -17,4 +17,4 @@ Day-3 in this lab the simulation mode of the cisco packet tracer have been used 
 
 
 
-Day-4 lab consists of updated configuration settings on the Router and Switch.
+Day-4 lab consists of updated configuration settings on the Router and Switch in a network.
