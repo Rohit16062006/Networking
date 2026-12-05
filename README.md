@@ -7,7 +7,7 @@ Day-1 lab is the introduction of sample network. it demonstartes how the data tr
 
 
 
-Day-2 in this lab the connectins are made to different devices using different types of cables.
+Day-2 in this lab the connections are made to different devices using different types of cables.
 
 
 
