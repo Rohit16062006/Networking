@@ -18,3 +18,9 @@ Day-3 in this lab the simulation mode of the cisco packet tracer have been used 
 
 
 Day-4 lab consists of updated configuration settings on the Router and Switch in a network.
+
+
+
+
+
+Day 5 & 6 - known the basics of Ethernet Lan Switching and clear Deminstration of the ARP(address resolution protocol)in the packet tracker in simulartion mode.
