@@ -28,4 +28,4 @@ Day 5 & 6 - known the basics of Ethernet Lan Switching and clear Deminstration o
 
 
 
-Day 7 & 8 - On DaY 7 & 8 the lab is about getting a better understanding of how data travells from different networks with IPv4 adressing and subnet masking.
+Day 7 & 8 - On DaY 7 & 8 the lab is about getting a better understanding of how data travells from different networks with IPv4 adressing and subnet masking in the local network.
