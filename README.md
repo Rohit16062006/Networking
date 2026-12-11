@@ -29,3 +29,8 @@ Day 5 & 6 - known the basics of Ethernet Lan Switching and clear Deminstration o
 
 
 Day 7 & 8 - On Day 7 & 8 the lab is about getting a better understanding of how data travells from different networks with IPv4 adressing and subnet masking in the local network.
+
+
+
+
+Day 9 - day 9 lab deals with the configuration of interfaces in a network by changing it's speed and duplex. Connecting different devices assigning ip to end hosts, routers and switches.
